@@ -1,0 +1,4 @@
+type app_lock_service, system_api_service, system_server_service, service_manager_type;
+
+allow system_server app_lock_service:service_manager add;
+allow appdomain app_lock_service:service_manager find;

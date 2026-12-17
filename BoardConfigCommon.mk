@@ -154,7 +154,7 @@ TARGET_RELEASETOOLS_EXTENSIONS := $(COMMON_PATH)/releasetools
 
 # SEPolicy
 BOARD_SEPOLICY_TEE_FLAVOR := mobicore
-include device/lineage/sepolicy/exynos/sepolicy.mk
+# include device/lineage/sepolicy/exynos/sepolicy.mk
 include device/samsung_slsi/sepolicy/sepolicy.mk
 BOARD_PLAT_PRIVATE_SEPOLICY_DIR += $(COMMON_PATH)/sepolicy/private
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
@@ -199,3 +199,4 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
 # Inherit from the proprietary version
 include vendor/samsung/universal7420-common/BoardConfigVendor.mk
+BOARD_KERNEL_CMDLINE := androidboot.selinux=permissive

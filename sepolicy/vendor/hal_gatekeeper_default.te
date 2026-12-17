@@ -6,3 +6,8 @@ allow hal_gatekeeper_default gatekeeper_efs_file:dir search;
 allow hal_gatekeeper_default gatekeeper_efs_file:file rw_file_perms;
 
 allow hal_gatekeeper_default tee:unix_stream_socket connectto;
+
+allow hal_gatekeeper_default gatekeeper_efs_file:dir { open read getattr lock search ioctl add_name remove_name write create };
+
+allow hal_gatekeeper_default gatekeeper_efs_file:file { create setattr };
+allow hal_gatekeeper_default gatekeeper_efs_file:dir { unlink rename };

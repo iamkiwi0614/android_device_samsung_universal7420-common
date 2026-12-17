@@ -49,3 +49,4 @@ wifi.active.interface            u:object_r:wifi_prop:s0
 wifi.direct.interface            u:object_r:wifi_prop:s0
 wifi.interface                   u:object_r:wifi_prop:s0
 wlan.driver.status               u:object_r:wifi_prop:s0
+ro.nfc.port                     u:object_r:vendor_nfc_prop:s0

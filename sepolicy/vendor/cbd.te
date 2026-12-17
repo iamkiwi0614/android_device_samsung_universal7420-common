@@ -12,3 +12,11 @@ allow cbd radio_prop:property_service set;
 allow cbd sysfs:dir read;
 allow cbd sysfs_modem:dir { rw_file_perms search };
 allow cbd sysfs_modem:file rw_file_perms;
+
+# /dev/mif
+allow cbd mif_device:chr_file { read write open ioctl getattr };
+
+
+
+# /efs/nv_data.bin - NV validation
+allow cbd efs_file:file { read getattr open };

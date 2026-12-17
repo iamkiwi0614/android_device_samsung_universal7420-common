@@ -1,5 +1,7 @@
 {
   "Attributes": [
+    { "Name": "MemPressureLevel", "Controller": "memory", "File": "memory.pressure_level" },
+    { "Name": "CgroupEventControl", "Controller": "memory", "File": "cgroup.event_control" },
     {
       "Name": "LowCapacityCPUs",
       "Controller": "cpuset",
